@@ -24,7 +24,7 @@ This page takes you from zero to a running Python script on a device in a few mi
 ### Option A — download a release APK
 
 1. Open the project's [Releases page](https://github.com/Twisted-Hell-7/OFFLINE-PYTHON-IDE/releases).
-2. Download the attached `offline-python-ide-<version>-<sha>-debug.apk`.
+2. Open the newest release (for example `build-3`) and download `offline-python-ide-<version>-<sha>-debug.apk` from the direct link at the top of the notes or from the **Assets** section. GitHub's release *list* only shows tags, not files.
 3. Open the file on the device and allow "install from unknown sources" for your browser/file manager when prompted.
 
 ### Option B — build it yourself

@@ -148,7 +148,8 @@ with:
 ```
 
 - The tag is created at the pushed commit if it does not exist.
-- One APK asset is attached.
+- One APK asset is attached under **Assets**.
+- The release notes start with a direct download link generated from the APK name and tag, so the file is one click away from the release page.
 - The release body links the commit and repeats the debug-signing warning.
 - `fail_on_unmatched_files` turns a missing APK into a failed job rather than an empty release.
 
@@ -193,10 +194,13 @@ Also delete the corresponding GitHub Release/tag in the UI (or with `gh release 
 | What | Where |
 | --- | --- |
 | Release APK | Release assets (`…/releases/download/<tag>/<apk>`) |
-| Latest stable | `…/releases/latest` |
+| Release list | `…/releases` — shows tags only; open a release for assets |
+| Latest stable | `…/releases/latest` — 302s to the list while every build is a pre-release |
 | Workflow artifact | Actions run summary → `debug-apk` (30 days) |
 
 Release assets persist until you delete the release; artifacts expire.
+
+> GitHub never shows assets on the releases *list*; they appear inside a release under **Assets** (or via the direct link at the top of the body). Because branch builds are pre-releases, there is no "Latest" badge until you push a `v*` tag.
 
 Direct example:
 

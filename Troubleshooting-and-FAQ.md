@@ -13,6 +13,7 @@ Symptom-first troubleshooting, followed by frequently asked questions. Exact mes
 | *"There was a problem parsing the package"* | Corrupt/partial download | Re-download the release asset |
 | Play Protect warns about an unknown app | Sideloaded debug build | Expected; allow only if you trust the source |
 | App opens then closes immediately | Native library/ABI or storage problem | Check logcat; try a clean install |
+| Releases page shows a tag but no APK | Assets are only visible inside a release, and the list shows tags; all builds are pre-releases so `/releases/latest` redirects to the list | Open the newest release and use the download link at the top or the file under **Assets** |
 
 There is no auto-update mechanism. Updates are manual downloads from [Releases](https://github.com/Twisted-Hell-7/OFFLINE-PYTHON-IDE/releases).
 
